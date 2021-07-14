@@ -16,4 +16,4 @@ We have set up multiple channels for support:
 
 - [Email](mailto:james.collins@slq.qld.gov.au). As a last resort, you can email me for support and advice. However, it is preferred if you use the Slack or Reddit channels so everyone can contribute and view previously asked questions.
 
-> ❗️ **[Issue Tracker](https://github.com/slqic/naocadet/issues):** please do not post questions to the issue tracker. The Issue tracker is reserved for reporting bugs and feature requests.
+> ❗️ **[Issue Tracker](https://github.com/nomadjimbob/NAO-Cadet/issues):** please do not post questions to the issue tracker. The Issue tracker is reserved for reporting bugs and feature requests.
