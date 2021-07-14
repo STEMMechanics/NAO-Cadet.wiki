@@ -12,8 +12,8 @@ This program was originally developed by James Collins within the Inclusive Comm
 
 We have set up multiple channels for support:
 
-- This wiki has a ton of information for users and developers and we try hard to keep it as up-to-date as possible.
+- This wiki has information for users and developers and we try hard to keep it as up-to-date as possible.
 
-- [Email](mailto:james.collins@slq.qld.gov.au). As a last resort, you can email me for support and advice. However, it is preferred if you use the Slack or Reddit channels so everyone can contribute and view previously asked questions.
+- [Email](mailto:james.collins@outlook.com.au). You can email me for support and advice.
 
 > ❗️ **[Issue Tracker](https://github.com/nomadjimbob/NAO-Cadet/issues):** please do not post questions to the issue tracker. The Issue tracker is reserved for reporting bugs and feature requests.
